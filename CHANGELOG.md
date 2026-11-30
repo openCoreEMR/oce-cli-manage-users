@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.0](https://github.com/openCoreEMR/oce-cli-manage-users/compare/0.0.3...0.1.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* **php:** the tool no longer installs or runs on PHP 8.2 or 8.3.
+
+### Code Refactoring
+
+* apply rector PHP 8.4 set ([7fe1b83](https://github.com/openCoreEMR/oce-cli-manage-users/commit/7fe1b83b917a59bcf310ac8dbd9c1d7c10000e81))
+
+
+### Build System
+
+* **php:** raise the PHP floor from 8.2 to 8.4 ([0ed981a](https://github.com/openCoreEMR/oce-cli-manage-users/commit/0ed981a7cd6f88611a4fb4d009de4e14a62ed32a))
+
 ## [0.0.3](https://github.com/openCoreEMR/oce-cli-manage-users/compare/0.0.2...0.0.3) (2026-10-21)
 
 
