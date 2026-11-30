@@ -14,4 +14,4 @@ jobs:
     permissions:
       contents: read
     with:
-      php-versions: '["8.2"]'
+      php-versions: '["8.4"]'

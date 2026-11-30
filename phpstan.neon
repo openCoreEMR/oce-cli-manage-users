@@ -4,7 +4,7 @@ parameters:
         - src
         - bin
 
-    phpVersion: 80200
+    phpVersion: 80400
 
     bootstrapFiles:
         # Resolve OpenEMR\… symbols against the sub-vendor copy, kept out of the

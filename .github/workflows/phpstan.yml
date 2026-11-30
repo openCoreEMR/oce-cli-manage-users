@@ -32,4 +32,4 @@ jobs:
     with:
       name: Run PHPStan
       run: composer phpstan
-      php-version: '8.2'
+      php-version: '8.4'

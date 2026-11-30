@@ -25,4 +25,4 @@ jobs:
       name: PHP Syntax Check
       run: composer php-lint
       install-deps: false
-      php-version: '8.2'
+      php-version: '8.4'

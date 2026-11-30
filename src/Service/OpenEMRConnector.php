@@ -25,7 +25,7 @@ class OpenEMRConnector
     // The D modifier makes $ match end-of-string only — without it, "site\n"
     // would slip past, since $ defaults to "end-of-string OR just before a
     // trailing newline."
-    private const SITE_PATTERN = '/^[A-Za-z0-9_-]+$/D';
+    private const string SITE_PATTERN = '/^[A-Za-z0-9_-]+$/D';
 
     private string $openemrPath = '';
     private string $site = 'default';

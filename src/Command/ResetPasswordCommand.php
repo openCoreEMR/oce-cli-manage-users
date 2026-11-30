@@ -28,14 +28,14 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 #[AsCommand(name: 'user:reset-password', description: "Reset an OpenEMR user's password")]
 class ResetPasswordCommand extends AbstractUserCommand
 {
-    private const RANDOM_PASSWORD_LENGTH = 20;
-    private const RANDOM_PASSWORD_MAX_ATTEMPTS = 32;
+    private const int RANDOM_PASSWORD_LENGTH = 20;
+    private const int RANDOM_PASSWORD_MAX_ATTEMPTS = 32;
     // Excludes look-alikes (0/O/o, 1/l/I) to reduce transcription errors.
-    private const RANDOM_LOWER = 'abcdefghijkmnpqrstuvwxyz';
-    private const RANDOM_UPPER = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
-    private const RANDOM_DIGIT = '23456789';
+    private const string RANDOM_LOWER = 'abcdefghijkmnpqrstuvwxyz';
+    private const string RANDOM_UPPER = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
+    private const string RANDOM_DIGIT = '23456789';
     // Shell-safe symbols: no quotes, backslash, backtick, $, parens, <, >, |, ;, &, space.
-    private const RANDOM_SYMBOL = '!@#%^*-_=+?';
+    private const string RANDOM_SYMBOL = '!@#%^*-_=+?';
 
     private readonly PasswordPolicyInterface $policy;
 
