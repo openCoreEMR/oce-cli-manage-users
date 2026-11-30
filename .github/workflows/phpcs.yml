@@ -30,4 +30,4 @@ jobs:
     with:
       name: Run PHP CodeSniffer
       run: composer phpcs
-      php-version: '8.2'
+      php-version: '8.4'

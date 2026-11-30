@@ -22,4 +22,4 @@ jobs:
     with:
       name: Normalize composer.json (check)
       run: composer normalize --dry-run
-      php-version: '8.2'
+      php-version: '8.4'

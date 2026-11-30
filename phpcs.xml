@@ -15,7 +15,7 @@
 
     <rule ref="PSR12"/>
 
-    <config name="testVersion" value="8.2-"/>
+    <config name="testVersion" value="8.4-"/>
 
     <rule ref="Generic.Arrays.DisallowLongArraySyntax"/>
     <rule ref="Generic.CodeAnalysis.UnusedFunctionParameter"/>
