@@ -22,7 +22,7 @@ on:
 
 jobs:
   rector:
-    uses: openCoreEMR/github-workflows-public/.github/workflows/php-composer-script.yml@1.5.0
+    uses: openCoreEMR/github-workflows-public/.github/workflows/php-composer-script.yml@1.6.0
     permissions:
       contents: read
     with:
