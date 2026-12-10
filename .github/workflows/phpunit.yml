@@ -10,7 +10,7 @@ on:
 
 jobs:
   phpunit:
-    uses: openCoreEMR/github-workflows-public/.github/workflows/php-tests.yml@1.5.0
+    uses: openCoreEMR/github-workflows-public/.github/workflows/php-tests.yml@1.6.0
     permissions:
       contents: read
     with:

@@ -22,6 +22,6 @@ on:
 
 jobs:
   dclint:
-    uses: openCoreEMR/github-workflows-public/.github/workflows/dclint.yml@1.5.0
+    uses: openCoreEMR/github-workflows-public/.github/workflows/dclint.yml@1.6.0
     permissions:
       contents: read
