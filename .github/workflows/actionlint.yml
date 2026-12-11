@@ -16,6 +16,6 @@ on:
 
 jobs:
   actionlint:
-    uses: openCoreEMR/github-workflows-public/.github/workflows/actionlint.yml@1.6.0
+    uses: openCoreEMR/github-workflows-public/.github/workflows/actionlint.yml@1.7.0
     permissions:
       contents: read
